@@ -126,7 +126,7 @@ Umer is always yours, if you choose to have me by your side. ❤️
     <p>A few memories I wanted to share with you.</p>
     <div class="gallery">
       <div class="photo-frame"><img src="memory1.jpeg" alt="A special memory"></div>
-      <div class="photo-frame"><img src="memory3.jpg" alt="A special memory"></div>
+      <div class="photo-frame"><img src="memory3.jpeg" alt="A special memory"></div>
       <div class="photo-frame"><img src="Memory6.jpeg" alt="A special memory"></div>
       <div class="photo-frame"><img src="Memory9.jpeg" alt="A special memory"></div>
     </div>
